@@ -5,11 +5,11 @@ on:
       - master
       
 env:
-  name: "Android Studio and SDK Tools"
-  comment: "Android Studio for Windows"
-  url: "https://redirector.gvt1.com/edgedl/android/studio/install/4.1.2.0/android-studio-ide-201.7042882-windows.exe"
-  file_name: "android-studio-ide-201.7042882-windows.exe"
-  piece_size: 19 # Check the README.md for recommended piece size
+  name: "EA SPORTS FC 26.7z.001"
+  comment: "EA SPORTS FC 26"
+  url: "https://trashbytes.net/dl/QLgxXR4_GHBbwixRY4f_JaA7Yvz92BdJdNgq2IGMKLWC1t75csx81urT7xRYMCuxi7OM_nXHABMU47Xy8UEgEZGGGGNXSvsx-XIJ40HT1crpJjC3EzUDI0FP?v=1761601213-qCZ7DuWwXkWHohX9QSQrUCQKUPrBtxpoGGGLPvDlnnY%3D"
+  file_name: "EA SPORTS FC 26.7z.001"
+  piece_size: 24 # Check the README.md for recommended piece size
       
 jobs:
   create:
