@@ -1,4 +1,4 @@
-name: Create torrent
+name: Avatar 1 Water book
 on:
   push:
     branches:
@@ -7,9 +7,9 @@ on:
 env:
   name: "Android Studio and SDK Tools"
   comment: "Android Studio for Windows"
-  url: "https://redirector.gvt1.com/edgedl/android/studio/install/4.1.2.0/android-studio-ide-201.7042882-windows.exe"
-  file_name: "android-studio-ide-201.7042882-windows.exe"
-  piece_size: 19 # Check the README.md for recommended piece size
+  url: "https://sr9.mdiaload.com/files/1/tzmqgjmgo43j3z/Avatar.The.Last.Airbender.S01.1080p.BluRay.rar"
+  file_name: "Avatar.The.Last.Airbender.S01.1080p.BluRay.rar"
+  piece_size: 23 # Check the README.md for recommended piece size
       
 jobs:
   create:
